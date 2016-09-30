@@ -1,4 +1,5 @@
-In the spirit of the World&ndash;Wide Web, MakeanIco provides a public API for favicons of each country flag.
+In the spirit of the World&ndash;Wide Web, MakeanIco provides a public API for favicons of each country&nbsp;flag.  
+Follow the link in the flag column to be taken to the edit screen for flags&nbsp;below.
 
 | Flag | Country Code        | Country Name | Edit Page           | SVG Icon  | PNG Icon  | ICO Icon  |
 | -----|---------------------|--------------|---------------------|-----------|-----------|-----------|

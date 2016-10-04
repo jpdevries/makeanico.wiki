@@ -1,4 +1,4 @@
-Makeanico is a web app by JP de Vries created as a submission to the 2016 10kB Apart Contest. It is built upon an accessible HTML foundation and tries to add a little something special for each modern browser.
+Makeanico is a web app by JP de Vries created as a submission to the 2016 10kApart Contest. It is built upon an accessible HTML foundation and tries to add a little something special for each modern browser.
 
 ## Edge
  - Accessibility: Edge has a fantastic accessibility score. With littler ARIA needed, the implicit accessibility of the semantic HTML layer shine through&nbsp;here.

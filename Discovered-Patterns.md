@@ -1,0 +1,2 @@
+## Lazy Referrer
+Rather than require the possibly heavy data URI the `<form>` that makes up the Export widget gets the data from the Referrer&nbsp;Header. Kinda hack and possible unreliable but it works and shaved off a few kB for&nbsp;10kApart.
